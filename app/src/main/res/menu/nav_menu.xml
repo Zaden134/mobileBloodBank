@@ -1,0 +1,20 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home"/>
+    <item android:id="@+id/nav_blood_list"
+        android:icon="@drawable/ic_list"
+        android:title="Blood List"/>
+    <item android:id="@+id/nav_blood_tracking"
+        android:icon="@drawable/ic_blood"
+        android:title="Blood Tracking"/>
+    <item android:id="@+id/nav_blood_stock"
+        android:icon="@drawable/ic_storage"
+        android:title="Blood Stock"/>
+    <item android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_person"
+        android:title="Profile"/>
+    <item android:id="@+id/nav_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="Logout"/>
+</menu>

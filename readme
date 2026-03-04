@@ -1,0 +1,38 @@
+
+# 📱 MobileBloodBank
+
+Ứng dụng di động hỗ trợ theo dõi và nhận thông báo các đợt hiến máu từ hệ thống BloodBank.
+
+---
+
+## 📌 Overview
+
+MobileBloodBank là phiên bản mobile của hệ thống BloodBank Web, giúp người dùng:
+
+- Xem danh sách đợt hiến máu
+- Nhận thông báo
+- Theo dõi lịch sử đăng ký
+
+---
+
+## 🚀 Tech Stack
+
+- Java
+- Android Studio
+- REST API Integration
+
+---
+
+## ⚙️ Features
+
+- Hiển thị danh sách đợt hiến máu
+- Kết nối API từ BloodBank Web
+- Giao diện thân thiện người dùng
+
+---
+
+## 🛠 Setup
+
+1. Clone repository:
+```bash
+git clone https://github.com/Zaden134/mobileBloodBank
